@@ -1,0 +1,67 @@
+{
+"users": [
+{
+"user-id": 1,
+"name": "Sree Lasya",
+"email": "sreelasya@gmail.com",
+"password": "Welcome1",
+"habit ids": [1, 2, 3]
+},
+{
+"user-id": 2,
+"name": "Sahasra",
+"email": "sahasra@gmail.com",
+"password": "Welcome1",
+"habit ids": [4, 5]
+},
+{
+"user-id": 3,
+"name": "Irene",
+"email": "irene@gmail.com",
+"password": "Welcome1",
+"habit ids": [6, 7]
+},
+{
+"user-id": 4,
+"name": "Ananya",
+"email": "ananya@gmail.com",
+"password": "Welcome1",
+"habit ids": [8, 9, 10]
+},
+{
+"user-id": 5,
+"name": "John Doe",
+"email": "john.doe@gmail.com",
+"password": "Welcome1",
+"habit ids": [11, 12]
+},
+{
+"user-id": 6,
+"name": "Jane Smith",
+"email": "jane.smith@gmail.com",
+"password": "Welcome1",
+"habit ids": [13, 14]
+},
+{
+"user-id": 7,
+"name": "Alex Johnson",
+"email": "alex.johnson@gmail.com",
+"password": "Welcome1",
+"habit ids": [15, 16]
+},
+{
+"user-id": 8,
+"name": "Emily Brown",
+"email": "emily.brown@gmail.com",
+"password": "Welcome1",
+"habit ids": [17, 18]
+},
+{
+"user-id": 9,
+"name": "Michael Davis",
+"email": "michael.davis@gmail.com",
+"password": "Welcome1",
+"habit ids": [19]
+}
+]
+}

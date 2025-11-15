@@ -1,0 +1,156 @@
+{
+"habits": [
+{
+"habit-id": 1,
+"days-completed": 0,
+"content": "Drink 8 glasses of water",
+"duration": 7,
+"color": 3,
+"last-played game": 1
+},
+{
+"habit-id": 2,
+"days-completed": 0,
+"content": "Take medicine everyday",
+"duration": 356,
+"color": 1,
+"last-played game": 3
+},
+{
+"habit-id": 3,
+"days-completed": 2,
+"content": "Finish Data Science HW",
+"duration": 7,
+"color": 5,
+"last-played game": 2
+},
+{
+"habit-id": 4,
+"days-completed": 0,
+"content": "Journal Today",
+"duration": 1,
+"color": 2,
+"last-played game": 3
+},
+{
+"habit-id": 5,
+"days-completed": 0,
+"content": "Read for 20 minutes",
+"duration": 30,
+"color": 4,
+"last-played game": 2
+},
+{
+"habit-id": 6,
+"days-completed": 1,
+"content": "Meditate for 10 minutes",
+"duration": 21,
+"color": 1,
+"last-played game": 4
+},
+{
+"habit-id": 7,
+"days-completed": 0,
+"content": "Go for a walk",
+"duration": 14,
+"color": 6,
+"last-played game": 1
+},
+{
+"habit-id": 8,
+"days-completed": 3,
+"content": "Exercise for 30 minutes",
+"duration": 30,
+"color": 2,
+"last-played game": 3
+},
+{
+"habit-id": 9,
+"days-completed": 0,
+"content": "Practice coding for 1 hour",
+"duration": 60,
+"color": 5,
+"last-played game": 2
+},
+{
+"habit-id": 10,
+"days-completed": 5,
+"content": "Floss teeth",
+"duration": 365,
+"color": 3,
+"last-played game": 1
+},
+{
+"habit-id": 11,
+"days-completed": 0,
+"content": "Write in a gratitude journal",
+"duration": 7,
+"color": 1,
+"last-played game": 4
+},
+{
+"habit-id": 12,
+"days-completed": 0,
+"content": "Wake up at 7 AM",
+"duration": 21,
+"color": 4,
+"last-played game": 3
+},
+{
+"habit-id": 13,
+"days-completed": 1,
+"content": "Go to bed by 11 PM",
+"duration": 14,
+"color": 2,
+"last-played game": 2
+},
+{
+"habit-id": 14,
+"days-completed": 0,
+"content": "Eat 5 servings of fruit/vegetables",
+"duration": 30,
+"color": 6,
+"last-played game": 1
+},
+{
+"habit-id": 15,
+"days-completed": 0,
+"content": "No junk food",
+"duration": 7,
+"color": 5,
+"last-played game": 4
+},
+{
+"habit-id": 16,
+"days-completed": 2,
+"content": "Learn a new word",
+"duration": 90,
+"color": 3,
+"last-played game": 3
+},
+{
+"habit-id": 17,
+"days-completed": 0,
+"content": "Practice musical instrument",
+"duration": 60,
+"color": 1,
+"last-played game": 2
+},
+{
+"habit-id": 18,
+"days-completed": 0,
+"content": "Review daily goals",
+"duration": 1,
+"color": 4,
+"last-played game": 1
+},
+{
+"habit-id": 19,
+"days-completed": 1,
+"content": "Tidy up for 15 minutes",
+"duration": 14,
+"color": 2,
+"last-played game": 4
+}
+]
+}
