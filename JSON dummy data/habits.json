@@ -1,5 +1,4 @@
-{
-"habits": [
+[
 {
 "habit-id": 1,
 "days-completed": 0,
@@ -153,4 +152,3 @@
 "last-played game": 4
 }
 ]
-}
